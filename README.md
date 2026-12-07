@@ -13,3 +13,9 @@ As a data analyst contracting with Row Health, this analysis will be hinged on p
 There are three main tables referenced, with the Entity Relationship Diagram (ERD) below:
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/f18a7c2e-dbc9-443f-a793-b0cf0fe10a13" />
+
+## Process-Driven Documentation and Deliverables
+
+- Completed Tableau dashboard can be accessed here.
+- High-level and data driven insights can be found below
+- In this project, a stakeholder powerpoint was created, and a presentation was arranged for the claims management and marketing teams (full presentation available upon request)
