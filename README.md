@@ -1,5 +1,6 @@
 <p align="center">
-  <img width="400" alt="RowHealth Orange Logo" src="https://github.com/user-attachments/assets/a05419dd-96cb-4648-a86c-7e8b60480ea5" />
+  <img width="400" alt="RowHealth Orange-Blue Arc Logo" src="https://github.com/user-attachments/assets/26914e5d-9acc-4b1e-b29f-f7418739a274" />
+
 
 # <p align="center"> Marketing Campaign Analysis
 
