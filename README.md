@@ -51,7 +51,6 @@ Some COVID-based campaigns also had abnormally high CACs at $1.2-$1.3K.
 ## Process-Driven Documentation and Deliverables
 
 - Completed Tableau dashboard can be accessed [here](https://public.tableau.com/views/RowHealthDashboard_17985585237860/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-- High-level and data driven insights can be found below
 - In this project, a stakeholder powerpoint was created, and a presentation was arranged for the claims management and marketing teams (full presentation available upon request)
 
 <img width="2798" height="2998" alt="Dashboard 1" src="https://github.com/user-attachments/assets/cd18d41e-68eb-4442-910e-cd8c26f97908" />
