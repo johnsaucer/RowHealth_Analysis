@@ -18,9 +18,9 @@ There are three main tables referenced, with the Entity Relationship Diagram (ER
 
 **In order to evaluate campaign performance, we focused on the following key metrics:**
 
-**Signup Rate**: The percent of people who see a campaign and subsequently sign up for a Row Health plan.
-**Cost per Signup**: The average dollars spent in order to acquire a signup from each campaign.
-**Click through Rate:** The percent of people who see a campaign and click on the associated link.
+**Signup Rate**: The percent of people who see a campaign and subsequently sign up for a Row Health plan.  
+**Cost per Signup**: The average dollars spent in order to acquire a signup from each campaign.  
+**Click through Rate:** The percent of people who see a campaign and click on the associated link.  
 
 **Signup Rate**
 
